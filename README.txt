@@ -50,4 +50,4 @@ DEMO LOGIN
 No PIN/login is included in this version because it is a service-flow prototype.
 The account is a demo account ending in 4821 and starts with R5,000.
 
-For a classroom demonstration only. Do not connect to real banking systems.
+For a project demonstration only. Do not connect to real banking systems.
