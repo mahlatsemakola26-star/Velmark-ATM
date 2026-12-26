@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Maroon Grey ATM | Simulation</title><link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+<div class="app-shell">
+  <header class="topbar">
+    <div class="brand"><div class="brand-mark">M</div><div><strong>Velmark BANK</strong><small>SELF-SERVICE ATM SIMULATION</small></div></div>
+    <div class="top-right"><span class="demo-pill">DEMO ENVIRONMENT</span><span class="status-dot"></span><span>System online</span></div>
+  </header>
+  <main>
+    <section class="welcome">
+      <div><p class="eyebrow">WELCOME TO Velmark</p><h1>Your banking, <em>made simple.</em></h1><p class="sub">Choose a service below. This simulation records transactions and prints a collection receipt for approved withdrawals.</p></div>
+      <div class="welcome-icon">⌁</div>
+    </section>
+    <section class="dashboard">
+      <div class="balance-card">
+        <div class="balance-head"><span>AVAILABLE ACCOUNT BALANCE</span><span class="lock">▣ SECURE SESSION</span></div>
+        <div class="balance" id="balance">R5,000.00</div>
+        <div class="balance-foot"><span>Demo account •••• 4821</span><span>South African Rand (ZAR)</span></div>
+      </div>
+      <div class="notes-card">
+        <div class="section-head"><div><p class="eyebrow">CASH COLLECTION</p><h2>Available notes</h2></div><span class="note-count">4 DENOMINATIONS</span></div>
+        <p class="muted">The ATM does not store or dispense cash. These are the notes supported for collection at the counter.</p>
+        <div class="notes-grid"><div class="note n200"><b>R200</b><small>NOTE</small></div><div class="note n100"><b>R100</b><small>NOTE</small></div><div class="note n50"><b>R50</b><small>NOTE</small></div><div class="note n20"><b>R20</b><small>NOTE</small></div></div>
+        <p class="note-warning">ⓘ R10 notes and coins are not available in this simulation.</p>
+      </div>
+    </section>
+    <section class="services">
+      <div class="section-head"><div><p class="eyebrow">ATM SERVICES</p><h2>What would you like to do?</h2></div><span class="muted">Select a service to continue</span></div>
+      <div class="service-grid">
+        <article class="service-card active">
+          <div class="service-icon">↗</div><h3>Withdraw cash</h3><p>Request up to R2,000 per transaction and receive a receipt to collect your cash at a store or counter.</p>
+          <label for="withdrawAmount">Withdrawal amount (R)</label><input id="withdrawAmount" type="number" min="1" step="10" placeholder="e.g. 500">
+          <div class="quick-amounts"><button data-amount="200">R200</button><button data-amount="500">R500</button><button data-amount="1000">R1,000</button><button data-amount="2000">R2,000</button></div>
+          <button class="primary full" id="withdrawBtn">Request withdrawal <span>→</span></button>
+        </article>
+        <article class="service-card">
+          <div class="service-icon pale">＋</div><h3>Deposit money</h3><p>Record a deposit into your demo account and update your available balance.</p>
+          <label for="depositAmount">Deposit amount (R)</label><input id="depositAmount" type="number" min="1" step="0.01" placeholder="e.g. 750">
+          <div class="deposit-hint">Deposits are simulated and do not involve physical cash handling.</div>
+          <button class="secondary full" id="depositBtn">Confirm deposit <span>→</span></button>
+        </article>
+        <article class="service-card balance-service">
+          <div class="service-icon pale">◎</div><h3>Check balance</h3><p>View the latest available balance on your demo account.</p>
+          <div class="mini-balance"><span>Current balance</span><strong id="miniBalance">R5,000.00</strong></div>
+          <button class="secondary full" id="checkBtn">Refresh balance <span>↻</span></button>
+        </article>
+      </div>
+    </section>
+    <section class="bottom-grid">
+      <div class="history-card">
+        <div class="section-head"><div><p class="eyebrow">ACCOUNT ACTIVITY</p><h2>Recent transactions</h2></div><button class="text-button" id="refreshBtn">Refresh ↻</button></div>
+        <div id="transactions" class="transactions"><div class="empty">No transactions yet. Your activity will appear here.</div></div>
+      </div>
+      <aside class="info-card"><div class="info-icon">▤</div><p class="eyebrow">IMPORTANT</p><h3>How cash collection works</h3><ol><li>Submit a withdrawal request.</li><li>Keep the approved receipt safe.</li><li>Visit the participating store or bank counter.</li><li>Present the receipt to collect your cash.</li></ol><p class="small-print">No cash is held or dispensed by this ATM. A receipt is proof of an approved request in this demonstration only.</p></aside>
+    </section>
+    <footer><span>© 2026 Velmark Bank • ATM Simulation Project</span><button id="resetBtn" class="reset">Reset demo account</button></footer>
+  </main>
+</div>
+<div id="toast" class="toast" role="status"></div>
+<div id="receiptModal" class="modal hidden"><div class="receipt"><button class="close" id="closeReceipt">×</button><div class="receipt-brand">Velmark BANK</div><p class="receipt-sub">WITHDRAWAL COLLECTION RECEIPT</p><div class="approved">✓ WITHDRAWAL APPROVED</div><div class="receipt-line"><span>Receipt number</span><b id="rNumber"></b></div><div class="receipt-line"><span>Date & time</span><b id="rDate"></b></div><div class="receipt-line total"><span>Amount to collect</span><b id="rAmount"></b></div><div class="receipt-line"><span>Note breakdown</span><b id="rNotes"></b></div><div class="receipt-rule"></div><p class="collect-title">COLLECT YOUR CASH</p><p class="collect-text">Take this receipt to a participating store or bank counter to collect your cash. This ATM does not hold or dispense cash.</p><div class="receipt-footer">Thank you for banking with Velmark.</div><button class="primary full print" onclick="window.print()">Print receipt</button></div></div>
+<script src="/app.js"></script>
+</body></html>

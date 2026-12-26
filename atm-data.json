@@ -1,0 +1,50 @@
+{
+  "Balance": 13199.99,
+  "Transactions": [
+    {
+      "ReceiptNo": "ATM-261226-135116-821",
+      "Date": "2026-12-26T13:51:16.9809186+02:00",
+      "Type": "Withdrawal",
+      "Amount": 200,
+      "Status": "Approved \u2014 collect cash at the store/counter using this receipt",
+      "Notes": "1 \u00D7 R200",
+      "CollectAtCounter": true
+    },
+    {
+      "ReceiptNo": "95bdfb3b387546fd9d1a7ba622150503",
+      "Date": "2026-12-26T13:21:42.6082077+02:00",
+      "Type": "Deposit",
+      "Amount": 600,
+      "Status": "Deposit successful",
+      "Notes": "\u2014",
+      "CollectAtCounter": false
+    },
+    {
+      "ReceiptNo": "ATM-261226-132112-207",
+      "Date": "2026-12-26T13:21:12.9414174+02:00",
+      "Type": "Withdrawal",
+      "Amount": 200,
+      "Status": "Approved \u2014 collect cash at the store/counter using this receipt",
+      "Notes": "1 \u00D7 R200",
+      "CollectAtCounter": true
+    },
+    {
+      "ReceiptNo": "33a54697fcfc4bd3a78561fd0d1822d0",
+      "Date": "2026-12-26T13:19:57.6642934+02:00",
+      "Type": "Deposit",
+      "Amount": 8499.99,
+      "Status": "Deposit successful",
+      "Notes": "\u2014",
+      "CollectAtCounter": false
+    },
+    {
+      "ReceiptNo": "ATM-261226-131915-334",
+      "Date": "2026-12-26T13:19:15.6858999+02:00",
+      "Type": "Withdrawal",
+      "Amount": 500,
+      "Status": "Approved \u2014 collect cash at the store/counter using this receipt",
+      "Notes": "2 \u00D7 R200, 1 \u00D7 R100",
+      "CollectAtCounter": true
+    }
+  ]
+}
