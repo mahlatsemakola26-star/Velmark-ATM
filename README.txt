@@ -1,4 +1,5 @@
 Velmark BANK — ATM RECEIPT SIMULATION
+Originally built: 2025 | Improved: 2025 | Rebuilt & Uploaded: 2026
 ======================================
 
 REQUIREMENTS
